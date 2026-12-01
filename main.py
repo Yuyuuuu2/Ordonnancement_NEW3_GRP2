@@ -1,5 +1,5 @@
 from lire_fichier import lire_fichier
-from graphe import construire_matrice,afficher_triplets, afficher_matrice
+from graphe import construire_graphe,afficher_graphe, afficher_matrice
 from verification import verifier_graphe
 from rangs import calculer_rangs
 from calendriers import calculer_calendriers
@@ -42,8 +42,8 @@ def traiter_tableau(nom_fichier):
 
     # 2 - Graphe : triplets puis matrice (à partir de la mémoire)
     titre("Création du graphe d'ordonnancement")
-    matrice = construire_matrice(N, taches)
-    afficher_triplets(matrice)
+    matrice = construire_graphe(N, taches)
+    afficher_graphe(matrice)
     titre("Matrice des valeurs")
     afficher_matrice(matrice)
 
