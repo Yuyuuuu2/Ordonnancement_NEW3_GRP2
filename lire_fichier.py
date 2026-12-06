@@ -1,4 +1,3 @@
-
 def lire_fichier(nom_fichier):
 
     # Dictionnaire contenant les tâches

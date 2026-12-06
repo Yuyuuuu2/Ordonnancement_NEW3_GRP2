@@ -1,4 +1,3 @@
-
 def construire_graphe(N, taches):
 
     # Sommets fictifs

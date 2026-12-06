@@ -1,4 +1,3 @@
-
 def calculer_rangs(matrice):
     n = len(matrice)
 

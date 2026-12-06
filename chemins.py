@@ -1,4 +1,3 @@
-
 def chemins_critiques(matrice, au_plus_tot, marges):
 
     n = len(matrice)
